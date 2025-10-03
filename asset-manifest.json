@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.js": "/Inmobiliaria.com/static/js/main.a4f7aae2.js",
+    "static/js/931.6e179108.js": "/Inmobiliaria.com/static/js/931.6e179108.js",
+    "static/media/hero.jpg": "/Inmobiliaria.com/static/media/hero.2e6c249d0d909affd8b4.jpg",
+    "static/media/MaterialIcons.ttf": "/Inmobiliaria.com/static/media/MaterialIcons.120b4c7bbd155bd0a04d.ttf",
+    "static/media/Casas1.jpg": "/Inmobiliaria.com/static/media/Casas1.97c95e4085e783daa367.jpg",
+    "favicon.ico": "/Inmobiliaria.com/favicon.ico",
+    "static/media/avatar.jpg": "/Inmobiliaria.com/static/media/avatar.8d101ac251e34c16525e.jpg",
+    "index.html": "/Inmobiliaria.com/index.html",
+    "favicon-32.png": "/Inmobiliaria.com/favicon-32.png",
+    "favicon-16.png": "/Inmobiliaria.com/favicon-16.png",
+    "manifest.json": "/Inmobiliaria.com/manifest.json",
+    "serve.json": "/Inmobiliaria.com/serve.json",
+    "main.a4f7aae2.js.map": "/Inmobiliaria.com/static/js/main.a4f7aae2.js.map",
+    "931.6e179108.js.map": "/Inmobiliaria.com/static/js/931.6e179108.js.map"
+  },
+  "entrypoints": [
+    "static/js/931.6e179108.js",
+    "static/js/main.a4f7aae2.js"
+  ]
+}
